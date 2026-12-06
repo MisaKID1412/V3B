@@ -1,0 +1,8 @@
+scope,room_id,face_count,K_correct_count,unordered_area_TV_mean
+four_room_all_faces,,32,1,0.38040630762740524
+four_room_K1_faces,,22,1,0.443352444724383
+four_room_K2_faces,,10,0,0.24192480601405414
+per_room_all_faces,room_O,8,1,0.18060944428603357
+per_room_all_faces,room_A,8,0,0.5054712434533287
+per_room_all_faces,room_B,10,0,0.47973974977987954
+per_room_all_faces,room_C,6,0,0.31449314072721263

@@ -1,0 +1,90 @@
+{
+  "version": "ieeevr2027-paper",
+  "provenance": "Reference settings for the methods and evaluation protocol described in the paper.",
+  "geometry": {
+    "floor_quantile": 0.12,
+    "ceiling_quantile": 0.88,
+    "outward_wall_quantile": 0.92,
+    "reference_height": 1.6851,
+    "base_max_height_shift": 0.08,
+    "base_max_wall_shift": 0.18,
+    "refit_scale": "pre_refit_height / reference_height",
+    "base_abs_depth_tolerance": 0.045,
+    "relative_depth_coefficient": 0.035,
+    "base_point_to_plane_tolerance": 0.055,
+    "projection_scale": "post_refit_height / reference_height"
+  },
+  "label_field": {
+    "data_weight": 1,
+    "seed_weight": 5,
+    "boundary_weight": 0.025,
+    "opencv_uint8_Lab_likelihood_scales": [
+      34,
+      9,
+      9
+    ],
+    "context_weight_intercept": 0.15,
+    "context_weight_slope": 0.85
+  },
+  "prototype": {
+    "discrepancy_weights": {
+      "lab_delta_fixed_unit": 1,
+      "std_delta": 0.22,
+      "rgb_std_delta": 0.15,
+      "edge_delta": 0.16,
+      "sat_delta": 0.12,
+      "input_lab_delta": 0.48,
+      "input_sat_delta": 0.08
+    },
+    "retention_weights": {
+      "floor": 2.4,
+      "other": 0.55
+    },
+    "clean_weights": {
+      "compose": 0.35,
+      "rank": 0.035,
+      "contamination": 18,
+      "small": 1,
+      "purity": 1,
+      "retention": 1,
+      "sharpness": 1,
+      "valid_support": -0.25,
+      "safe_area": -0.2,
+      "source_contribution": -0.18
+    },
+    "replacement_gates": {
+      "clean_gain": 0.15,
+      "old_contamination": 0.06,
+      "contamination_drop": 0.035
+    }
+  },
+  "paper_regions": {
+    "atlas_max_side_px": 4096,
+    "atlas_density_by_room": {
+      "scene_00002_room_253": 900,
+      "scene_00013_room_150": 900,
+      "scene_00013_room_221": 900,
+      "scene_00075_room_249": 900,
+      "scene_00100_room_249": 900,
+      "scene_00106_room_2705": 900,
+      "scene_00109_room_224": 900,
+      "scene_00134_room_2096": 900,
+      "scene_00143_room_773": 900,
+      "scene_00147_room_3974": 900,
+      "scene_00181_room_69758": 900,
+      "room_O": 900,
+      "room_A": 2700,
+      "room_B": 2700,
+      "room_C": 2700
+    },
+    "normal_abs_cos_min": 0.6,
+    "initial_clusters": 12,
+    "min_clusters": 1,
+    "max_clusters": 8,
+    "min_purity": 0.86,
+    "min_region_pixels": 64,
+    "max_candidates_per_material": 3,
+    "merge_ab_distance": 4.4,
+    "merge_L_distance": 90
+  }
+}

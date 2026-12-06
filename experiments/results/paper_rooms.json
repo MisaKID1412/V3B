@@ -1,0 +1,20 @@
+{
+  "mode": "paper",
+  "design_count": 10,
+  "room_count": 11,
+  "two_room_design": "scene_00013",
+  "room_ids": [
+    "scene_00002_room_253",
+    "scene_00013_room_150",
+    "scene_00013_room_221",
+    "scene_00075_room_249",
+    "scene_00100_room_249",
+    "scene_00106_room_2705",
+    "scene_00109_room_224",
+    "scene_00134_room_2096",
+    "scene_00143_room_773",
+    "scene_00147_room_3974",
+    "scene_00181_room_69758"
+  ],
+  "source": "Rooms evaluated in Tables 1 and 2"
+}

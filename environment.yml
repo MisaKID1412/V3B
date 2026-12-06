@@ -1,0 +1,17 @@
+name: v3b-reconstruction
+channels:
+  - pytorch
+  - nvidia
+  - defaults
+dependencies:
+  - python=3.10
+  - pytorch=2.5.1=py3.10_cuda12.1*
+  - torchvision=0.20.1=py310_cu121
+  - pytorch-cuda=12.1
+  - numpy=1.26.4
+  - scipy=1.11.4
+  - pip
+  - pip:
+      - shapely==2.0.7
+      - opencv-python-headless==4.11.0.86
+      - -r requirements-runtime.txt

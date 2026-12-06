@@ -1,0 +1,298 @@
+room,method,metric,value
+scene_00002_room_253,MVInpainter,PSNR,10.085510297762285
+scene_00002_room_253,MVInpainter,SSIM,0.6202124969755648
+scene_00002_room_253,MVInpainter,LPIPS,0.617780088867732
+scene_00002_room_253,MVInpainter,MAE,0.26682384352683447
+scene_00002_room_253,MVInpainter,Dispersion,0.11628580844959217
+scene_00002_room_253,Fillerbuster,PSNR,8.930685730085537
+scene_00002_room_253,Fillerbuster,SSIM,0.5489660556004388
+scene_00002_room_253,Fillerbuster,LPIPS,0.6669393694400204
+scene_00002_room_253,Fillerbuster,MAE,0.28346834598011655
+scene_00002_room_253,Fillerbuster,Dispersion,0.16165861813282686
+scene_00002_room_253,Weighted RGB fusion,PSNR,9.4258
+scene_00002_room_253,Weighted RGB fusion,SSIM,0.7024
+scene_00002_room_253,Weighted RGB fusion,LPIPS,0.5208
+scene_00002_room_253,Weighted RGB fusion,MAE,0.2562
+scene_00002_room_253,LaMa-completed atlas,PSNR,7.1903
+scene_00002_room_253,LaMa-completed atlas,SSIM,0.586
+scene_00002_room_253,LaMa-completed atlas,LPIPS,0.5962
+scene_00002_room_253,LaMa-completed atlas,MAE,0.4131
+scene_00002_room_253,V3B clean BaseColor (unlit),PSNR,16.92645619216062
+scene_00002_room_253,V3B clean BaseColor (unlit),SSIM,0.8217
+scene_00002_room_253,V3B clean BaseColor (unlit),LPIPS,0.44920025236651
+scene_00002_room_253,V3B clean BaseColor (unlit),MAE,0.0898
+scene_00002_room_253,Full V3B (illuminated),PSNR,13.9131
+scene_00002_room_253,Full V3B (illuminated),SSIM,0.8424
+scene_00002_room_253,Full V3B (illuminated),LPIPS,0.3163
+scene_00002_room_253,Full V3B (illuminated),MAE,0.1481
+scene_00002_room_253,Full V3B (illuminated),Dispersion,0.00353
+scene_00013_room_150,MVInpainter,PSNR,15.982693770370517
+scene_00013_room_150,MVInpainter,SSIM,0.6519966582469171
+scene_00013_room_150,MVInpainter,LPIPS,0.38590187774745344
+scene_00013_room_150,MVInpainter,MAE,0.10620646984556859
+scene_00013_room_150,MVInpainter,Dispersion,0.07891251817850262
+scene_00013_room_150,Fillerbuster,PSNR,16.116314615244953
+scene_00013_room_150,Fillerbuster,SSIM,0.6303256735498639
+scene_00013_room_150,Fillerbuster,LPIPS,0.3980968917896168
+scene_00013_room_150,Fillerbuster,MAE,0.10531975631658251
+scene_00013_room_150,Fillerbuster,Dispersion,0.06917584229568984
+scene_00013_room_150,Weighted RGB fusion,PSNR,13.4605
+scene_00013_room_150,Weighted RGB fusion,SSIM,0.5776
+scene_00013_room_150,Weighted RGB fusion,LPIPS,0.3653
+scene_00013_room_150,Weighted RGB fusion,MAE,0.1559
+scene_00013_room_150,LaMa-completed atlas,PSNR,13.3488
+scene_00013_room_150,LaMa-completed atlas,SSIM,0.5857
+scene_00013_room_150,LaMa-completed atlas,LPIPS,0.3307
+scene_00013_room_150,LaMa-completed atlas,MAE,0.1527
+scene_00013_room_150,V3B clean BaseColor (unlit),PSNR,13.315637787393463
+scene_00013_room_150,V3B clean BaseColor (unlit),SSIM,0.5974
+scene_00013_room_150,V3B clean BaseColor (unlit),LPIPS,0.6463800038563503
+scene_00013_room_150,V3B clean BaseColor (unlit),MAE,0.1749
+scene_00013_room_150,Full V3B (illuminated),PSNR,13.3354
+scene_00013_room_150,Full V3B (illuminated),SSIM,0.671
+scene_00013_room_150,Full V3B (illuminated),LPIPS,0.3551
+scene_00013_room_150,Full V3B (illuminated),MAE,0.1704
+scene_00013_room_150,Full V3B (illuminated),Dispersion,0.00515
+scene_00013_room_221,MVInpainter,PSNR,10.710875450338948
+scene_00013_room_221,MVInpainter,SSIM,0.6185343335259499
+scene_00013_room_221,MVInpainter,LPIPS,0.6165872721932094
+scene_00013_room_221,MVInpainter,MAE,0.23148989060484612
+scene_00013_room_221,MVInpainter,Dispersion,0.0871480082214931
+scene_00013_room_221,Fillerbuster,PSNR,9.093868413633674
+scene_00013_room_221,Fillerbuster,SSIM,0.520442427740996
+scene_00013_room_221,Fillerbuster,LPIPS,0.6821262669086353
+scene_00013_room_221,Fillerbuster,MAE,0.2693184253277069
+scene_00013_room_221,Fillerbuster,Dispersion,0.1712093769519707
+scene_00013_room_221,Weighted RGB fusion,PSNR,13.1852
+scene_00013_room_221,Weighted RGB fusion,SSIM,0.7361
+scene_00013_room_221,Weighted RGB fusion,LPIPS,0.4849
+scene_00013_room_221,Weighted RGB fusion,MAE,0.1975
+scene_00013_room_221,LaMa-completed atlas,PSNR,7.1566
+scene_00013_room_221,LaMa-completed atlas,SSIM,0.4993
+scene_00013_room_221,LaMa-completed atlas,LPIPS,0.6646
+scene_00013_room_221,LaMa-completed atlas,MAE,0.3949
+scene_00013_room_221,V3B clean BaseColor (unlit),PSNR,14.473002318324305
+scene_00013_room_221,V3B clean BaseColor (unlit),SSIM,0.7337
+scene_00013_room_221,V3B clean BaseColor (unlit),LPIPS,0.5988830331402573
+scene_00013_room_221,V3B clean BaseColor (unlit),MAE,0.1253
+scene_00013_room_221,Full V3B (illuminated),PSNR,11.6848
+scene_00013_room_221,Full V3B (illuminated),SSIM,0.8413
+scene_00013_room_221,Full V3B (illuminated),LPIPS,0.3427
+scene_00013_room_221,Full V3B (illuminated),MAE,0.2094
+scene_00013_room_221,Full V3B (illuminated),Dispersion,0.00425
+scene_00075_room_249,MVInpainter,PSNR,11.106726911056404
+scene_00075_room_249,MVInpainter,SSIM,0.5183493671646028
+scene_00075_room_249,MVInpainter,LPIPS,0.620922247863339
+scene_00075_room_249,MVInpainter,MAE,0.2225262135971032
+scene_00075_room_249,MVInpainter,Dispersion,0.10256132268664651
+scene_00075_room_249,Fillerbuster,PSNR,11.476509601473273
+scene_00075_room_249,Fillerbuster,SSIM,0.5169110148916898
+scene_00075_room_249,Fillerbuster,LPIPS,0.6400725043508176
+scene_00075_room_249,Fillerbuster,MAE,0.21200184540364803
+scene_00075_room_249,Fillerbuster,Dispersion,0.13212784169114236
+scene_00075_room_249,Weighted RGB fusion,PSNR,9.7511
+scene_00075_room_249,Weighted RGB fusion,SSIM,0.5703
+scene_00075_room_249,Weighted RGB fusion,LPIPS,0.5207
+scene_00075_room_249,Weighted RGB fusion,MAE,0.2636
+scene_00075_room_249,LaMa-completed atlas,PSNR,7.9396
+scene_00075_room_249,LaMa-completed atlas,SSIM,0.4681
+scene_00075_room_249,LaMa-completed atlas,LPIPS,0.547
+scene_00075_room_249,LaMa-completed atlas,MAE,0.3425
+scene_00075_room_249,V3B clean BaseColor (unlit),PSNR,12.637852263685375
+scene_00075_room_249,V3B clean BaseColor (unlit),SSIM,0.6130
+scene_00075_room_249,V3B clean BaseColor (unlit),LPIPS,0.6785095732724276
+scene_00075_room_249,V3B clean BaseColor (unlit),MAE,0.1910
+scene_00075_room_249,Full V3B (illuminated),PSNR,16.9587
+scene_00075_room_249,Full V3B (illuminated),SSIM,0.8193
+scene_00075_room_249,Full V3B (illuminated),LPIPS,0.353
+scene_00075_room_249,Full V3B (illuminated),MAE,0.1078
+scene_00075_room_249,Full V3B (illuminated),Dispersion,0.00357
+scene_00100_room_249,MVInpainter,PSNR,11.936656871039428
+scene_00100_room_249,MVInpainter,SSIM,0.5713635666778607
+scene_00100_room_249,MVInpainter,LPIPS,0.5861260168466588
+scene_00100_room_249,MVInpainter,MAE,0.20862732894708247
+scene_00100_room_249,MVInpainter,Dispersion,0.08055227292795451
+scene_00100_room_249,Fillerbuster,PSNR,10.702194614279925
+scene_00100_room_249,Fillerbuster,SSIM,0.48565210645260243
+scene_00100_room_249,Fillerbuster,LPIPS,0.6479780991447354
+scene_00100_room_249,Fillerbuster,MAE,0.22752284226391056
+scene_00100_room_249,Fillerbuster,Dispersion,0.13901949476411718
+scene_00100_room_249,Weighted RGB fusion,PSNR,6.8661
+scene_00100_room_249,Weighted RGB fusion,SSIM,0.492
+scene_00100_room_249,Weighted RGB fusion,LPIPS,0.5951
+scene_00100_room_249,Weighted RGB fusion,MAE,0.3563
+scene_00100_room_249,LaMa-completed atlas,PSNR,5.899
+scene_00100_room_249,LaMa-completed atlas,SSIM,0.3801
+scene_00100_room_249,LaMa-completed atlas,LPIPS,0.6612
+scene_00100_room_249,LaMa-completed atlas,MAE,0.4619
+scene_00100_room_249,V3B clean BaseColor (unlit),PSNR,9.724345824012394
+scene_00100_room_249,V3B clean BaseColor (unlit),SSIM,0.5512
+scene_00100_room_249,V3B clean BaseColor (unlit),LPIPS,0.6716272959908495
+scene_00100_room_249,V3B clean BaseColor (unlit),MAE,0.2616
+scene_00100_room_249,Full V3B (illuminated),PSNR,12.8085
+scene_00100_room_249,Full V3B (illuminated),SSIM,0.721
+scene_00100_room_249,Full V3B (illuminated),LPIPS,0.3605
+scene_00100_room_249,Full V3B (illuminated),MAE,0.1629
+scene_00100_room_249,Full V3B (illuminated),Dispersion,0.00363
+scene_00106_room_2705,MVInpainter,PSNR,9.127819475630112
+scene_00106_room_2705,MVInpainter,SSIM,0.6009529604112623
+scene_00106_room_2705,MVInpainter,LPIPS,0.63553448206433
+scene_00106_room_2705,MVInpainter,MAE,0.30454090770240055
+scene_00106_room_2705,MVInpainter,Dispersion,0.0898365827474862
+scene_00106_room_2705,Fillerbuster,PSNR,8.031304746123226
+scene_00106_room_2705,Fillerbuster,SSIM,0.5502826336208575
+scene_00106_room_2705,Fillerbuster,LPIPS,0.6945864117788549
+scene_00106_room_2705,Fillerbuster,MAE,0.319510664070009
+scene_00106_room_2705,Fillerbuster,Dispersion,0.1606546746933387
+scene_00106_room_2705,Weighted RGB fusion,PSNR,12.9943
+scene_00106_room_2705,Weighted RGB fusion,SSIM,0.7945
+scene_00106_room_2705,Weighted RGB fusion,LPIPS,0.5159
+scene_00106_room_2705,Weighted RGB fusion,MAE,0.194
+scene_00106_room_2705,LaMa-completed atlas,PSNR,7.2151
+scene_00106_room_2705,LaMa-completed atlas,SSIM,0.5807
+scene_00106_room_2705,LaMa-completed atlas,LPIPS,0.5797
+scene_00106_room_2705,LaMa-completed atlas,MAE,0.3967
+scene_00106_room_2705,V3B clean BaseColor (unlit),PSNR,14.730438252258775
+scene_00106_room_2705,V3B clean BaseColor (unlit),SSIM,0.7665
+scene_00106_room_2705,V3B clean BaseColor (unlit),LPIPS,0.5327587329256442
+scene_00106_room_2705,V3B clean BaseColor (unlit),MAE,0.1426
+scene_00106_room_2705,Full V3B (illuminated),PSNR,13.0957
+scene_00106_room_2705,Full V3B (illuminated),SSIM,0.8081
+scene_00106_room_2705,Full V3B (illuminated),LPIPS,0.3644
+scene_00106_room_2705,Full V3B (illuminated),MAE,0.1392
+scene_00106_room_2705,Full V3B (illuminated),Dispersion,0.00486
+scene_00109_room_224,MVInpainter,PSNR,9.638821392261539
+scene_00109_room_224,MVInpainter,SSIM,0.548760656897123
+scene_00109_room_224,MVInpainter,LPIPS,0.6595679020037273
+scene_00109_room_224,MVInpainter,MAE,0.2759277930172349
+scene_00109_room_224,MVInpainter,Dispersion,0.10683580964253384
+scene_00109_room_224,Fillerbuster,PSNR,9.282983658940916
+scene_00109_room_224,Fillerbuster,SSIM,0.5002004924691726
+scene_00109_room_224,Fillerbuster,LPIPS,0.6944266776604956
+scene_00109_room_224,Fillerbuster,MAE,0.2985431257397966
+scene_00109_room_224,Fillerbuster,Dispersion,0.12743562651627968
+scene_00109_room_224,Weighted RGB fusion,PSNR,10.1022
+scene_00109_room_224,Weighted RGB fusion,SSIM,0.5974
+scene_00109_room_224,Weighted RGB fusion,LPIPS,0.5127
+scene_00109_room_224,Weighted RGB fusion,MAE,0.257
+scene_00109_room_224,LaMa-completed atlas,PSNR,7.1592
+scene_00109_room_224,LaMa-completed atlas,SSIM,0.4654
+scene_00109_room_224,LaMa-completed atlas,LPIPS,0.5833
+scene_00109_room_224,LaMa-completed atlas,MAE,0.3872
+scene_00109_room_224,V3B clean BaseColor (unlit),PSNR,11.538131828139505
+scene_00109_room_224,V3B clean BaseColor (unlit),SSIM,0.6990
+scene_00109_room_224,V3B clean BaseColor (unlit),LPIPS,0.631863995378187
+scene_00109_room_224,V3B clean BaseColor (unlit),MAE,0.2342
+scene_00109_room_224,Full V3B (illuminated),PSNR,13.7866
+scene_00109_room_224,Full V3B (illuminated),SSIM,0.7839
+scene_00109_room_224,Full V3B (illuminated),LPIPS,0.3704
+scene_00109_room_224,Full V3B (illuminated),MAE,0.1654
+scene_00109_room_224,Full V3B (illuminated),Dispersion,0.00432
+scene_00134_room_2096,MVInpainter,PSNR,14.969614847325396
+scene_00134_room_2096,MVInpainter,SSIM,0.6570156057409089
+scene_00134_room_2096,MVInpainter,LPIPS,0.48768398827154896
+scene_00134_room_2096,MVInpainter,MAE,0.12698980616544636
+scene_00134_room_2096,MVInpainter,Dispersion,0.07117219449750142
+scene_00134_room_2096,Fillerbuster,PSNR,13.48412313147017
+scene_00134_room_2096,Fillerbuster,SSIM,0.6590335843903176
+scene_00134_room_2096,Fillerbuster,LPIPS,0.5276399533381985
+scene_00134_room_2096,Fillerbuster,MAE,0.15134440199343946
+scene_00134_room_2096,Fillerbuster,Dispersion,0.07612243784508796
+scene_00134_room_2096,Weighted RGB fusion,PSNR,20.4545
+scene_00134_room_2096,Weighted RGB fusion,SSIM,0.7818
+scene_00134_room_2096,Weighted RGB fusion,LPIPS,0.393
+scene_00134_room_2096,Weighted RGB fusion,MAE,0.0761
+scene_00134_room_2096,LaMa-completed atlas,PSNR,15.2907
+scene_00134_room_2096,LaMa-completed atlas,SSIM,0.7488
+scene_00134_room_2096,LaMa-completed atlas,LPIPS,0.3178
+scene_00134_room_2096,LaMa-completed atlas,MAE,0.1394
+scene_00134_room_2096,V3B clean BaseColor (unlit),PSNR,20.66443011335549
+scene_00134_room_2096,V3B clean BaseColor (unlit),SSIM,0.7600
+scene_00134_room_2096,V3B clean BaseColor (unlit),LPIPS,0.45056071397175734
+scene_00134_room_2096,V3B clean BaseColor (unlit),MAE,0.0639
+scene_00134_room_2096,Full V3B (illuminated),PSNR,19.3805
+scene_00134_room_2096,Full V3B (illuminated),SSIM,0.7664
+scene_00134_room_2096,Full V3B (illuminated),LPIPS,0.4506
+scene_00134_room_2096,Full V3B (illuminated),MAE,0.0806
+scene_00134_room_2096,Full V3B (illuminated),Dispersion,0.00651
+scene_00143_room_773,MVInpainter,PSNR,9.287209609275962
+scene_00143_room_773,MVInpainter,SSIM,0.45896149232791644
+scene_00143_room_773,MVInpainter,LPIPS,0.7396080627270722
+scene_00143_room_773,MVInpainter,MAE,0.281687857434063
+scene_00143_room_773,MVInpainter,Dispersion,0.1267698146645755
+scene_00143_room_773,Fillerbuster,PSNR,7.6253490299781035
+scene_00143_room_773,Fillerbuster,SSIM,0.369440028760901
+scene_00143_room_773,Fillerbuster,LPIPS,0.768645198189408
+scene_00143_room_773,Fillerbuster,MAE,0.334344290354574
+scene_00143_room_773,Fillerbuster,Dispersion,0.18295681716412243
+scene_00143_room_773,Weighted RGB fusion,PSNR,9.8424
+scene_00143_room_773,Weighted RGB fusion,SSIM,0.5428
+scene_00143_room_773,Weighted RGB fusion,LPIPS,0.6279
+scene_00143_room_773,Weighted RGB fusion,MAE,0.2716
+scene_00143_room_773,LaMa-completed atlas,PSNR,5.4123
+scene_00143_room_773,LaMa-completed atlas,SSIM,0.292
+scene_00143_room_773,LaMa-completed atlas,LPIPS,0.7193
+scene_00143_room_773,LaMa-completed atlas,MAE,0.5098
+scene_00143_room_773,V3B clean BaseColor (unlit),PSNR,11.35764467557187
+scene_00143_room_773,V3B clean BaseColor (unlit),SSIM,0.6260
+scene_00143_room_773,V3B clean BaseColor (unlit),LPIPS,0.6817903659808975
+scene_00143_room_773,V3B clean BaseColor (unlit),MAE,0.2158
+scene_00143_room_773,Full V3B (illuminated),PSNR,11.9469
+scene_00143_room_773,Full V3B (illuminated),SSIM,0.7317
+scene_00143_room_773,Full V3B (illuminated),LPIPS,0.4686
+scene_00143_room_773,Full V3B (illuminated),MAE,0.1961
+scene_00143_room_773,Full V3B (illuminated),Dispersion,0.00167
+scene_00147_room_3974,MVInpainter,PSNR,11.065756637333967
+scene_00147_room_3974,MVInpainter,SSIM,0.5875451609183125
+scene_00147_room_3974,MVInpainter,LPIPS,0.6198605091462234
+scene_00147_room_3974,MVInpainter,MAE,0.2322639002668798
+scene_00147_room_3974,MVInpainter,Dispersion,0.08399674261693306
+scene_00147_room_3974,Fillerbuster,PSNR,9.142209232021314
+scene_00147_room_3974,Fillerbuster,SSIM,0.5016778321628392
+scene_00147_room_3974,Fillerbuster,LPIPS,0.6696486091193353
+scene_00147_room_3974,Fillerbuster,MAE,0.2658701354911308
+scene_00147_room_3974,Fillerbuster,Dispersion,0.17114134892145066
+scene_00147_room_3974,Weighted RGB fusion,PSNR,5.9364
+scene_00147_room_3974,Weighted RGB fusion,SSIM,0.4528
+scene_00147_room_3974,Weighted RGB fusion,LPIPS,0.5847
+scene_00147_room_3974,Weighted RGB fusion,MAE,0.3831
+scene_00147_room_3974,LaMa-completed atlas,PSNR,6.1425
+scene_00147_room_3974,LaMa-completed atlas,SSIM,0.429
+scene_00147_room_3974,LaMa-completed atlas,LPIPS,0.7065
+scene_00147_room_3974,LaMa-completed atlas,MAE,0.4541
+scene_00147_room_3974,V3B clean BaseColor (unlit),PSNR,15.092357929400048
+scene_00147_room_3974,V3B clean BaseColor (unlit),SSIM,0.7205
+scene_00147_room_3974,V3B clean BaseColor (unlit),LPIPS,0.4810566086400219
+scene_00147_room_3974,V3B clean BaseColor (unlit),MAE,0.1189
+scene_00147_room_3974,Full V3B (illuminated),PSNR,11.395
+scene_00147_room_3974,Full V3B (illuminated),SSIM,0.7386
+scene_00147_room_3974,Full V3B (illuminated),LPIPS,0.3548
+scene_00147_room_3974,Full V3B (illuminated),MAE,0.223
+scene_00147_room_3974,Full V3B (illuminated),Dispersion,0.00185
+scene_00181_room_69758,MVInpainter,PSNR,8.176731255580053
+scene_00181_room_69758,MVInpainter,SSIM,0.5189225441772947
+scene_00181_room_69758,MVInpainter,LPIPS,0.739430184020679
+scene_00181_room_69758,MVInpainter,MAE,0.31964708102180467
+scene_00181_room_69758,MVInpainter,Dispersion,0.15965176382010388
+scene_00181_room_69758,Fillerbuster,PSNR,6.527511109130026
+scene_00181_room_69758,Fillerbuster,SSIM,0.4907869184129791
+scene_00181_room_69758,Fillerbuster,LPIPS,0.7068484426474352
+scene_00181_room_69758,Fillerbuster,MAE,0.35044646597399104
+scene_00181_room_69758,Fillerbuster,Dispersion,0.2274351651457016
+scene_00181_room_69758,Weighted RGB fusion,PSNR,7.9575
+scene_00181_room_69758,Weighted RGB fusion,SSIM,0.695
+scene_00181_room_69758,Weighted RGB fusion,LPIPS,0.4462
+scene_00181_room_69758,Weighted RGB fusion,MAE,0.2576
+scene_00181_room_69758,LaMa-completed atlas,PSNR,5.3126
+scene_00181_room_69758,LaMa-completed atlas,SSIM,0.5221
+scene_00181_room_69758,LaMa-completed atlas,LPIPS,0.6555
+scene_00181_room_69758,LaMa-completed atlas,MAE,0.5102
+scene_00181_room_69758,V3B clean BaseColor (unlit),PSNR,16.144923961408256
+scene_00181_room_69758,V3B clean BaseColor (unlit),SSIM,0.8357
+scene_00181_room_69758,V3B clean BaseColor (unlit),LPIPS,0.32172761346226586
+scene_00181_room_69758,V3B clean BaseColor (unlit),MAE,0.0963
+scene_00181_room_69758,Full V3B (illuminated),PSNR,24.0918
+scene_00181_room_69758,Full V3B (illuminated),SSIM,0.9099
+scene_00181_room_69758,Full V3B (illuminated),LPIPS,0.248
+scene_00181_room_69758,Full V3B (illuminated),MAE,0.0548
+scene_00181_room_69758,Full V3B (illuminated),Dispersion,0.00268

@@ -1,0 +1,80 @@
+{
+  "face": "wall_01",
+  "candidates": [
+    {
+      "id": "wall_01_r03_v01_000147",
+      "region": 3,
+      "atoms": {
+        "lab_delta_fixed_unit": 1.477769147361171,
+        "std_delta": 0.513512134552002,
+        "rgb_std_delta": 0.3009454905986786,
+        "edge_delta": 0.03431568750076824,
+        "sat_delta": 0.09466510798249925,
+        "input_lab_delta": 1.2766210278904848,
+        "input_sat_delta": 0.14236218162945338,
+        "retention_collapse": 0.0,
+        "gradient_retention": 2.390609125940816,
+        "laplacian_retention": 2.5856483565579143,
+        "gray_std_retention": 0.9075879361606747
+      },
+      "contamination": 0.14457322293892505,
+      "small": 0.021875,
+      "purity": 0.0,
+      "retention": 0.0,
+      "sharpness": 0.0,
+      "valid_support": 1.0,
+      "safe_area": 1.0,
+      "source_contribution": 0.09228028101921622
+    },
+    {
+      "id": "wall_01_r03_v00_000138",
+      "region": 3,
+      "atoms": {
+        "lab_delta_fixed_unit": 1.6479082101979567,
+        "std_delta": 0.508874237537384,
+        "rgb_std_delta": 0.30038273334503174,
+        "edge_delta": 0.03414117317232821,
+        "sat_delta": 0.06275054599557603,
+        "input_lab_delta": 1.2553064592773342,
+        "input_sat_delta": 0.10324540947164806,
+        "retention_collapse": 0.0,
+        "gradient_retention": 2.337254440066089,
+        "laplacian_retention": 2.2862261802021644,
+        "gray_std_retention": 1.386898632306503
+      },
+      "contamination": 0.013130829855799674,
+      "small": 0.0,
+      "purity": 0.0,
+      "retention": 0.0,
+      "sharpness": 0.0,
+      "valid_support": 1.0,
+      "safe_area": 1.0,
+      "source_contribution": 0.12086885115654264
+    },
+    {
+      "id": "wall_01_r03_v02_000131",
+      "region": 3,
+      "atoms": {
+        "lab_delta_fixed_unit": 1.8044659423237748,
+        "std_delta": 0.512391209602356,
+        "rgb_std_delta": 0.30239760875701904,
+        "edge_delta": 0.03685411065816879,
+        "sat_delta": 0.06425668086324418,
+        "input_lab_delta": 1.3465904296124962,
+        "input_sat_delta": 0.11446896408285412,
+        "retention_collapse": 0.0,
+        "gradient_retention": 2.3691034651701313,
+        "laplacian_retention": 2.4410879063561604,
+        "gray_std_retention": 1.3343762599728712
+      },
+      "contamination": 0.016595892934128643,
+      "small": 0.0,
+      "purity": 0.0,
+      "retention": 0.0,
+      "sharpness": 0.0,
+      "valid_support": 1.0,
+      "safe_area": 1.0,
+      "source_contribution": 0.10206487504889476
+    }
+  ]
+}

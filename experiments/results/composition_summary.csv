@@ -1,0 +1,6 @@
+method,single_correct,single_total,dual_correct,dual_total,mean_area_tv_dual
+single_material_per_face,22,22,0,10,0.31775889085653375
+material_palette_mv_shared_proposal_commonfill,18,22,2,10,0.25362427065732357
+materialseg3d_mv_commonfill,17,22,7,10,0.2116386313242429
+v3b_commonfill,17,22,10,10,0.13702621697885933
+v3b_full,17,22,10,10,0.09211960383327118

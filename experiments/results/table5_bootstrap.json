@@ -1,0 +1,17 @@
+{
+  "table": 5,
+  "backend": "CHORD",
+  "unit": "material instance",
+  "pairing": "Trace-Back minus comparator on the same instance",
+  "order": "ascending instance_id",
+  "resamples": 10000,
+  "rng": "NumPy PCG64",
+  "seed": 20260716,
+  "interval": "percentile",
+  "quantiles": [
+    0.025,
+    0.975
+  ],
+  "n_instances": 33,
+  "within_resample": "equal instance weights"
+}

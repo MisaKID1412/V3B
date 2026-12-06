@@ -1,0 +1,5 @@
+SPDX-FileCopyrightText: Meta Platforms, Inc. and affiliates
+SPDX-FileCopyrightText: 2025 ByteDance Ltd. and/or its affiliates
+SPDX-License-Identifier: Apache-2.0
+
+Portions are adapted from Depth Anything 3, revision 41736238f5bced4debf3f2a12375d2466874866d, src/depth_anything_3/model/dinov2/vision_transformer.py and src/depth_anything_3/model/dualdpt.py. V3B changes the feature-storage and retrieval paths to offload retained features to pinned host memory and reload each DPT chunk. The complete license is in third_party_licenses/Depth-Anything-3-Apache-2.0.txt.

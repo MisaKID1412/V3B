@@ -1,0 +1,45 @@
+{
+  "base_values": {
+    "compose_lambda_std": 0.22,
+    "compose_lambda_rgb_std": 0.15,
+    "compose_lambda_edge": 0.16,
+    "compose_lambda_sat": 0.12,
+    "compose_lambda_input_lab": 0.48,
+    "compose_lambda_input_sat": 0.08,
+    "compose_lambda_ret_shared": 1.0,
+    "clean_alpha_c": 0.35,
+    "clean_lambda_r": 0.035,
+    "clean_lambda_C": 18.0,
+    "clean_lambda_v": 0.25,
+    "clean_lambda_safe": 0.2,
+    "clean_lambda_w": 0.18,
+    "P_purity_knee": 0.82
+  },
+  "lambda_ret_base_branches": {
+    "floor": 2.4,
+    "other": 0.55
+  },
+  "draw_order": [
+    "compose_lambda_std",
+    "compose_lambda_rgb_std",
+    "compose_lambda_edge",
+    "compose_lambda_sat",
+    "compose_lambda_input_lab",
+    "compose_lambda_input_sat",
+    "compose_lambda_ret_shared",
+    "clean_alpha_c",
+    "clean_lambda_r",
+    "clean_lambda_C",
+    "clean_lambda_v",
+    "clean_lambda_safe",
+    "clean_lambda_w",
+    "P_purity_knee"
+  ],
+  "interval": [
+    0.8,
+    1.2
+  ],
+  "repeat_count": 10,
+  "seed_base": 20260626,
+  "rng": "Python random.Random(seed) MT19937"
+}

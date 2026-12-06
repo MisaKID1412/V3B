@@ -1,0 +1,4 @@
+SPDX-FileCopyrightText: Ubisoft (upstream CHORD portions)
+SPDX-License-Identifier: LicenseRef-Ubisoft-ML-Research-Only-Copyleft
+
+This adapter is distributed under the Ubisoft Machine Learning License (Research-Only - Copyleft). It adapts Ubisoft La Forge CHORD, revision 675a29d1fee5e1b256833bd4edabd619be43d0c7, test.py. V3B modifications include local checkpoint loading, optional native-size padding and map export. The complete upstream license is in third_party_licenses/Ubisoft-CHORD-research-only.txt.
